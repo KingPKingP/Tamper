@@ -340,6 +340,8 @@ python sqlmap.py -u 'http://target.com/page.php?id=1' --dbs \
 ```
 
 ---
+![screenshot](img/nr1.png)
+![screenshot](img/nr2.png)
 
 ## Credits
 
